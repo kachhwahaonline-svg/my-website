@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Application Entry - Jan Seva Kendra</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        /* Header */
+        .header {
+            background: #1d2671;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logout {
+            background: #c33764;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            height: calc(100vh - 60px);
+            background: #2c2f4a;
+            position: fixed;
+            top: 60px;
+            left: 0;
+            color: white;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar ul li {
+            padding: 15px 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            cursor: pointer;
+        }
+
+        .sidebar ul li:hover,
+        .active {
+            background: #1d2671;
+        }
+
+        /* Main Content */
+        .main {
+            margin-left: 220px;
+            padding: 25px;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 700px;
+        }
+
+        .box h3 {
+            margin-bottom: 20px;
+            color: #1d2671;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .input-group input,
+        .input-group select,
+        .input-group textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .input-group textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        .save-btn {
+            background: #1d2671;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .save-btn:hover {
+            background: #141e61;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h2>Jan Seva Kendra Dashboard</h2>
+        <div class="logout">Logout</div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <ul>
+            <li>Dashboard</li>
+            <li>Add Service</li>
+            <li>Manage Services</li>
+            <li>Staff Management</li>
+            <li>Reports</li>
+            <li>Settings</li>
+            <li class="active">Application Entry</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <div class="box">
+            <h3>New Application Entry</h3>
+
+            <div class="input-group">
+                <label>Applicant Name</label>
+                <input type="text" placeholder="Enter applicant name">
+            </div>
+
+            <div class="input-group">
+                <label>Applicant Contact</label>
+                <input type="text" placeholder="Enter contact number">
+            </div>
+
+            <div class="input-group">
+                <label>Service</label>
+                <select>
+                    <option>Aadhar Card Update</option>
+                    <option>Income Certificate</option>
+                    <option>Birth Certificate</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Remarks / Details</label>
+                <textarea placeholder="Enter any remarks"></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>Assigned Staff</label>
+                <select>
+                    <option>Rahul Kumar</option>
+                    <option>Sunita Devi</option>
+                </select>
+            </div>
+
+            <button class="save-btn">Save Application</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
